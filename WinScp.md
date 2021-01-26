@@ -9,9 +9,32 @@ Ohjelma ladataan URL-osoitteesta `https://winscp.net/eng/download.php` tai sen v
 1. Kirjoita hakusanaksi WinScp 
 2. Siirry lataussivulle
 
+***
+
+
 ![WinScp:n lataussivu](https://github.com/MikaVainio/TukiTA/blob/main/Docs/Pictures/Lataus.png)
 
 1. Paina latauspainiketta
+
+***
+![Lisenssin hyväksyminen](https://github.com/MikaVainio/TukiTA/blob/main/Docs/Pictures/Lisenssi.png)
+
+Hyväksy lisenssi painamalla `Accept`-painiketta
+
+***
+![Asennusvaihtoehdot](https://github.com/MikaVainio/TukiTA/blob/main/Docs/Pictures/Asetukset.png)
+
+1. Valitse täysi asennus
+2. Paina `Next`-painiketta
+
+***
+
+![Käyttöliittymän valinta](https://github.com/MikaVainio/TukiTA/blob/main/Docs/Pictures/K%C3%A4ytt%C3%B6liittym%C3%A4nValinta.png)
+
+1. Valitse `Commander`-käyttöliittymä
+2. Paina `Next`-painiketta
+
+***
 
 ## Käyttöliitymä
 
