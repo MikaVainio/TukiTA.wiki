@@ -40,12 +40,6 @@ Hyväksy lisenssi painamalla `Accept`-painiketta
 
 ![WinSCP käyttöliittymä](https://github.com/MikaVainio/TukiTA/blob/main/Docs/Pictures/K%C3%A4ytt%C3%B6liittym%C3%A4.png)
 
-1. Otsikkopalkki
-2. Valikkorivi
-3. Painikevalikko
-4. Istuntovälilehdet
-5. Oman koneen kansiot
-6. FTP-palvelimen kansiot
 
 | Numero | Osa |
 |---|---|
@@ -82,4 +76,18 @@ Additional tasks:
 Initial user settings (can be changed later)
       Commander
 ```
+## Yhteyden määrittely
+FTP-palvelimen yhteys määritellään istuntovälilehtien avulla. Asennuksen jälkeen ohjelma pyytää ensimmäisen FTP-palvelimen tiedot:
 
+![Uuden yhteyden määrittely](https://github.com/MikaVainio/TukiTA/blob/main/Docs/Pictures/Yhteys.png)
+
+| Numero | Asetus / toiminto | Arvo |
+|---|---|
+1 | Protokollan valinta | FTP
+2 | Salaus | Ei salausta (No Encryption)
+3 | Palvelimen nimi | itftp.raisioakk.fi
+4 | Palvelimen portti | 21 (FTP:n oletus)
+5 | Käyttäjätunnus | itedu
+6 | Salasana | Q2werty
+7 | Tallennuspainike
+8 | Yhteydenmuodostuspainike
