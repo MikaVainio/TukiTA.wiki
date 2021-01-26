@@ -48,3 +48,9 @@ Additional tasks:
 Initial user settings (can be changed later)
       Commander
 ```
+
+```sql
+SELECT *
+FROM dbo.user
+WHERE firstname LIKE '%Miik%'
+```
