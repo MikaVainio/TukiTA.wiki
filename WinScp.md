@@ -1,7 +1,13 @@
 # WinScp ftp-asiakasohjelmisto
+Ohjelma on tarkoitettu FTP-protokollaan perustuvien palvelinten asiakasohjelmistoksi. Sen avulla ladataan koulun FTP-palvelimelta `ftp://itftp.raisioakk.fi` virtuaalikoneita ja asennusmedioita. Palvelin käyttää perinteistä FTP-protokollaa ja kuuntelee porttia 21.
 
 ## Asentaminen
-Ohjelma ladataan URL-osoitteesta `https://winscp.net/eng/download.php`.
+Ohjelma ladataan URL-osoitteesta `https://winscp.net/eng/download.php` tai sen voi etsiä hakukoneella.
+
+![Google-haku](https://github.com/MikaVainio/TukiTA/blob/main/Docs/Pictures/Googlehaku.png)
+
+1. Kirjoita hakusanaksi WinScp 
+2. Siirry lataussivulle
 
 ![WinScp:n lataussivu](https://github.com/MikaVainio/TukiTA/blob/main/Docs/Pictures/Lataus.png)
 
