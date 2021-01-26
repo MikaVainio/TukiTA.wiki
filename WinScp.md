@@ -51,8 +51,13 @@ Hyväksy lisenssi painamalla `Accept`-painiketta
 |---|---|
 1 | Otsikkopalkki
 2 | Valikkorivi
+3 | Painikevalikko
+4 | Istuntovälilehdet
+5 | Paikallisen (oman) koneen kansiot
+6 | Etäjärjestelmän (palvelimen) kansiot
 
-Koodilohko
+
+### Asetusten yhteenveto
 ```
 Destination location:
       C:\Program Files (x86)\WinSCP
@@ -78,8 +83,3 @@ Initial user settings (can be changed later)
       Commander
 ```
 
-```sql
-SELECT *
-FROM dbo.user
-WHERE firstname LIKE '%Miik%'
-```
