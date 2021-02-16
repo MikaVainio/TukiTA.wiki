@@ -40,3 +40,7 @@ _Kaavion tai raportin valinta (1) ja yleiskatsaus koneen toiminnasta (2)_
 ![Valvottavan kohteen lisääminen](https://github.com/MikaVainio/TukiTA/blob/main/Docs/Pictures/7PerformanceMonitorLis%C3%A4ys.png)
 
 _Valitaan kaavio (1), lisätään uusi kuvaaja (2), valitaan seurattava tietokone (3), mitattava suure (4), kohde tai yhteenveto (5), lisätään seurantalistaan (6) ja suljetaan ikkuna (7)._
+
+![Valmis kaavio](https://github.com/MikaVainio/TukiTA/blob/main/Docs/Pictures/8PerfMonKaavio.png)
+
+_Viivan värin valinta (1), prosessorin kuormitus (2), käyttäjän käynnistämien sovellusten aiheuttama kuormitus (3)._
