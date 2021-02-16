@@ -21,3 +21,11 @@ Lisätiedot välilehden toimintojen avulla voi tuhota prosessin aliprosesseineen
 Resurssimonitorin avulla voidaan seurata kokonaisuuden lisäksi haluttuja ominaisuuksia.
 
 ![Resurssimonitori](https://github.com/MikaVainio/TukiTA/blob/main/Docs/Pictures/4ResussiMonitori.png)
+
+_Tarkasteltavaksi valittu Teams-sovellus(1) näkyy kuvaajassa eri värillä (2)_
+
+Monitorista voi tarkastella erikseen haluttuja ominaisuuksia. Esimerkiksi verkko-välilehdeltä saadaan verkko-ongelmien selvittelyyn tarvittavia perustietoja:
+
+![Verkon tiedot Resurssien valvonnassa](https://github.com/MikaVainio/TukiTA/blob/main/Docs/Pictures/5ResurssimonitoriVerkko.png)
+
+_Valvottavan sovelluksen valinta (1), verkkoliikenteen määrä (2), sovelluksen avaamien yhteyksien eli ns. sokettien määrä (3), tilasto liikenteen tavumääristä (4), TCP-yhteyksien tilasto (5), sovelluksen avaamat kuuntelevat UDP-portit (6)_
