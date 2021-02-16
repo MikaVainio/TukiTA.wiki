@@ -29,3 +29,10 @@ Monitorista voi tarkastella erikseen haluttuja ominaisuuksia. Esimerkiksi verkko
 ![Verkon tiedot Resurssien valvonnassa](https://github.com/MikaVainio/TukiTA/blob/main/Docs/Pictures/5ResurssimonitoriVerkko.png)
 
 _Valvottavan sovelluksen valinta (1), verkkoliikenteen määrä (2), sovelluksen avaamien yhteyksien eli ns. sokettien määrä (3), tilasto liikenteen tavumääristä (4), TCP-yhteyksien tilasto (5), sovelluksen avaamat kuuntelevat UDP-portit (6)_
+
+## Suorituskyvyn valvonta
+Mikäli on tarvetta valvoa pidempään jonkin toiminnon suorituskykyä, voidaan ottaa käyttöön erillinen valvontatyökalu, joka mahdollistaa omien kuvaajien, lokitiedostojen ja raporttien luomisen.
+
+![Performance Monitor aloitusikkuna](https://github.com/MikaVainio/TukiTA/blob/main/Docs/Pictures/6PerformanceMonitorAloitusIkkuna.png)
+
+_Kaavion tai raportin valinta (1) ja yleiskatsaus koneen toiminnasta (2)_
