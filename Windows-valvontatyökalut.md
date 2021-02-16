@@ -12,3 +12,12 @@ _Valikkorivi(1), välilehdet (2), lajittelupainike (3), käyttäjän käynnistä
 ![Suorituskyky-välilehti](https://github.com/MikaVainio/TukiTA/blob/main/Docs/Pictures/2TaskManagerSuorituskyky.png)
 
 _Kuvaajan valinta (1), kuvaaja (2), yksityiskohtaiset tiedot (3), Resurssien valvonnan avauspainike (4)_
+
+Lisätiedot välilehden toimintojen avulla voi tuhota prosessin aliprosesseineen tai määritellä sovelluksen käytössä olevat ytimet. Hiiren 2-painikkeen valikosta löytyy muitakin hyödyllisiä toimintoja, kuten sovelluksen tai palvelun tietojen haku Internetistä. Osa työkaluista, kuten odotusketjun analysointi on tarkoitettu edistyneille sovelluskehittäjille.
+
+![Sovellukset-välilehti](https://github.com/MikaVainio/TukiTA/blob/main/Docs/Pictures/3TaskmanagerLis%C3%A4tiedot.png)
+
+## Resurssimonitori
+Resurssimonitorin avulla voidaan seurata kokonaisuuden lisäksi haluttuja ominaisuuksia.
+
+![Resurssimonitori](https://github.com/MikaVainio/TukiTA/blob/main/Docs/Pictures/4ResussiMonitori.png)
